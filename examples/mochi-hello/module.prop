@@ -1,0 +1,6 @@
+id=mochi-hello
+name=Mochi Hello
+version=1.0
+versionCode=1
+author=mochi
+description=Sample module: adds /system/etc/mochi-hello.txt and a log line at root time.
